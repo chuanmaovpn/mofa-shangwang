@@ -1,6 +1,6 @@
 # 魔法上网是什么意思？魔法、梯子、翻墙、科学上网、机场、节点，一次讲清
 
-> 这份说明由 [船锚VPN](https://getchuanmao.com) 团队维护。
+> 这份说明由 [船锚VPN](https://getchuanmao.com/?from=github-zh-mofa-shangwang) 团队维护。
 
 「魔法上网」「开魔法」「挂梯子」「科学上网」，说的是同一件事：打开谷歌、YouTube、Instagram 这些在国内直接打不开的网站和 App。说法这么多，是因为大家习惯用别的词来代替「翻墙」。
 
@@ -29,23 +29,23 @@
 
 ## 新手用哪一种
 
-不想研究节点和订阅，就用 VPN App：装好、注册、点连接，三步。我们做的船锚就是这一种，安卓、iPhone、Windows 电脑都有，官网 <https://getchuanmao.com>。每一步点哪里，见 [科学上网教程：三个平台一张表](https://github.com/chuanmaovpn/kexue-shangwang)。
+不想研究节点和订阅，就用 VPN App：装好、注册、点连接，三步。我们做的船锚就是这一种，安卓、iPhone、Windows 电脑都有，官网 [getchuanmao.com](https://getchuanmao.com/?from=github-zh-mofa-shangwang)。每一步点哪里，见 [科学上网教程：三个平台一张表](https://github.com/chuanmaovpn/kexue-shangwang)。
 
-愿意自己研究、想细调规则的，可以用代理软件加机场，见 [机场和 VPN 有什么区别？哪个好用](https://getchuanmao.com/guide-jichang.html)。
+愿意自己研究、想细调规则的，可以用代理软件加机场，见 [机场和 VPN 有什么区别？哪个好用](https://getchuanmao.com/guide-jichang.html?from=github-zh-mofa-shangwang)。
 
 ## 常见问题
 
-**「全局」好还是「分流」好？** 平时用分流：国内的 App 不绕国外，不会变慢。船锚的智能分流默认开着，不用自己选，见 [智能分流是什么？](https://getchuanmao.com/guide-smart-routing.html)
+**「全局」好还是「分流」好？** 平时用分流：国内的 App 不绕国外，不会变慢。船锚的智能分流默认开着，不用自己选，见 [智能分流是什么？](https://getchuanmao.com/guide-smart-routing.html?from=github-zh-mofa-shangwang)
 
-**魔法和加速器一样吗？** 游戏加速器不一样；叫「外网加速器」的其实是同一类，见 [VPN、代理、加速器有什么区别？](https://getchuanmao.com/guide-vpn-vs-proxy.html)
+**魔法和加速器一样吗？** 游戏加速器不一样；叫「外网加速器」的其实是同一类，见 [VPN、代理、加速器有什么区别？](https://getchuanmao.com/guide-vpn-vs-proxy.html?from=github-zh-mofa-shangwang)
 
-**有免费的魔法吗？** 有，不过得先看它靠什么赚钱，见 [免费 VPN 能用吗？](https://getchuanmao.com/guide-free-vpn.html)。船锚试用结束后有免费版，每天 200 MB。
+**有免费的魔法吗？** 有，不过得先看它靠什么赚钱，见 [免费 VPN 能用吗？](https://getchuanmao.com/guide-free-vpn.html?from=github-zh-mofa-shangwang)。船锚试用结束后有免费版，每天 200 MB。
 
-**「魔法失效了」怎么办？** 见 [梯子老是被封、不稳定怎么办？](https://getchuanmao.com/guide-tizi-unstable.html)
+**「魔法失效了」怎么办？** 见 [梯子老是被封、不稳定怎么办？](https://getchuanmao.com/guide-tizi-unstable.html?from=github-zh-mofa-shangwang)
 
 ## 延伸阅读
 
-- [梯子、翻墙、科学上网是什么意思？](https://getchuanmao.com/guide-fanqiang.html)
-- [手机怎么翻墙？](https://getchuanmao.com/guide-phone-fanqiang.html)
-- [电脑怎么翻墙、上外网？](https://getchuanmao.com/guide-pc-fanqiang.html)
-- [全部使用指南](https://getchuanmao.com/guide.html)
+- [梯子、翻墙、科学上网是什么意思？](https://getchuanmao.com/guide-fanqiang.html?from=github-zh-mofa-shangwang)
+- [手机怎么翻墙？](https://getchuanmao.com/guide-phone-fanqiang.html?from=github-zh-mofa-shangwang)
+- [电脑怎么翻墙、上外网？](https://getchuanmao.com/guide-pc-fanqiang.html?from=github-zh-mofa-shangwang)
+- [全部使用指南](https://getchuanmao.com/guide.html?from=github-zh-mofa-shangwang)
